@@ -83,7 +83,7 @@ extension PortView {
                         .padding()
                         .background(
                             RoundedRectangle(cornerRadius: 10)
-                                .stroke(selectCoin?.id != item.id ? .gray.opacity(0.3) : Color.myActGreen, lineWidth: 2)
+                                .stroke(selectCoin?.id != item.id ? Color.gray.opacity(0.3) : Color.myActGreen, lineWidth: 2)
                         )
                         .animation(.default, value: selectCoin?.id)
                         .onTapGesture {

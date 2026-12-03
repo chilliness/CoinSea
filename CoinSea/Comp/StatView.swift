@@ -27,7 +27,8 @@ struct StatView: View {
                     .font(.caption2)
                     .rotationEffect(.degrees((stat.percent ?? 0) >= 0 ? 0 : 180))
                 Text(stat.percent?.asPercentString() ?? "")
-                    .font(.caption.bold())
+                    .font(.caption)
+                    .fontWeight(.bold)
             }
             .foregroundStyle((stat.percent ?? 0) >= 0 ? Color.myActGreen : Color.myActRed)
             .opacity(stat.percent == nil ? 0 : 1)

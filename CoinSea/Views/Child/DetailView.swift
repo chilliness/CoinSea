@@ -70,9 +70,10 @@ extension DetailView {
                     }
                 } label: {
                     Text(showMore ? "Less" : "Read more...")
-                        .font(.caption.bold())
-                        .foregroundStyle(Color.myActBlue)
                         .padding(.vertical, 4)
+                        .font(.caption)
+                        .fontWeight(.bold)
+                        .foregroundStyle(Color.myActBlue)
                 }
             }
             .frame(maxWidth: .infinity)
@@ -82,7 +83,8 @@ extension DetailView {
     @ViewBuilder
     private func extGrid(title: String, data: [StatMod]) -> some View {
         Text(title)
-            .font(.title.bold())
+            .font(.title)
+            .fontWeight(.bold)
             .foregroundStyle(Color.myActPrimary)
             .frame(maxWidth: .infinity, alignment: .leading)
         Divider()

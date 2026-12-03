@@ -43,7 +43,8 @@ extension CoinRowView {
                 .frame(width: 30, height: 30)
                 .overlay(alignment: .bottom) {
                     Text("\(coin.rank)")
-                        .font(.footnote.bold())
+                        .font(.footnote)
+                        .fontWeight(.bold)
                         .foregroundStyle(Color.myTextSecondary)
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)
@@ -62,7 +63,7 @@ extension CoinRowView {
     private func extCenterCol() -> some View {
         VStack(alignment: .trailing) {
             Text(coin.currentHoldingsValue.asCurrencyWith2Decimals())
-                .bold()
+                .fontWeight(.bold)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
             Text((coin.currentHoldings ?? 0).asNumberString())
@@ -74,7 +75,7 @@ extension CoinRowView {
     private func extRightCol() -> some View {
         VStack(alignment: .trailing) {
             Text("\(coin.currentPrice.asCurrencyWith6Decimals())")
-                .bold()
+                .fontWeight(.bold)
                 .foregroundStyle(Color.myActPrimary)
             Text(coin.priceChangePercentage24H?.asPercentString() ?? "")
                 .foregroundStyle((coin.priceChangePercentage24H ?? 0) >= 0 ? Color.myActGreen : Color.myActRed)

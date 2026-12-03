@@ -42,7 +42,8 @@ extension AboutView {
                     .frame(width: 100, height: 100)
                     .isRounded(20)
                 Text("Built with MVVM Architecture and SwiftData, following an expert-led YouTuber course.")
-                    .font(.callout.bold())
+                    .font(.callout)
+                    .fontWeight(.bold)
                     .foregroundStyle(Color.myActPrimary)
             }
             .padding(.vertical)
@@ -50,7 +51,8 @@ extension AboutView {
                 Link("Terms of Service", destination: tUrl)
                 Link("Privacy Policy", destination: pUrl)
             }
-            .font(.caption.bold())
+            .font(.caption)
+            .fontWeight(.bold)
             .foregroundStyle(Color.myActBlue)
         } header: {
             Text("Overview")
@@ -66,7 +68,8 @@ extension AboutView {
                     .scaledToFit()
                     .frame(height: 100)
                 Text("Cryptocurrency data provided by CoinGecko's free API. Prices may be slightly delayed.")
-                    .font(.callout.bold())
+                    .font(.callout)
+                    .fontWeight(.bold)
                     .foregroundStyle(Color.myActPrimary)
             }
             .padding(.vertical)
@@ -74,7 +77,8 @@ extension AboutView {
                 Link("Terms of Service", destination: tUrl)
                 Link("Privacy Policy", destination: pUrl)
             }
-            .font(.caption.bold())
+            .font(.caption)
+            .fontWeight(.bold)
             .foregroundStyle(Color.myActBlue)
         } header: {
             Text("Additional")
